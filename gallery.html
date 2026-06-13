@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.className+=" js";</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse illustrated travel scenes from ExploreEase Travel — tap any image to view it larger.">
+  <title>Gallery | ExploreEase Travel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="container nav-wrapper">
+    <a class="logo" href="index.html">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z" fill="#fff"/><circle cx="12" cy="10" r="2.6" fill="#FF6B4A"/></svg></span>
+      ExploreEase <span>Travel</span>
+    </a>
+    <button class="nav-toggle" aria-controls="main-navigation" aria-expanded="false">Menu</button>
+    <nav aria-label="Main navigation">
+      <ul class="nav-menu" id="main-navigation">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main-content">
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">A little wanderlust</span>
+    <h1>Travel gallery</h1>
+    <p class="lead">Illustrated scenes from the destinations we love. Tap any image to view it larger.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="gallery-grid">
+      <button class="gallery-item tall reveal" data-d="1"><img src="images/dubai.svg" alt="Dubai city skyline at sunset"><span class="cap">Dubai</span></button>
+      <button class="gallery-item reveal" data-d="2"><img src="images/maldives.svg" alt="Maldives beach resort and lagoon"><span class="cap">Maldives</span></button>
+      <button class="gallery-item reveal" data-d="3"><img src="images/singapore.svg" alt="Singapore skyline and garden supertrees"><span class="cap">Singapore</span></button>
+      <button class="gallery-item reveal" data-d="1"><img src="images/paris.svg" alt="Paris and the Eiffel Tower"><span class="cap">Paris</span></button>
+      <button class="gallery-item tall reveal" data-d="2"><img src="images/mountains.svg" alt="Mountain ranges at sunrise"><span class="cap">Mountain tours</span></button>
+      <button class="gallery-item reveal" data-d="3"><img src="images/temple.svg" alt="Heritage temple at golden hour"><span class="cap">Cultural tours</span></button>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2><span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z" fill="#fff"/><circle cx="12" cy="10" r="2.6" fill="#FF6B4A"/></svg></span> ExploreEase Travel</h2>
+        <p class="small">A calm, static travel website for destination research, package comparison and customer enquiries — designed to help you choose with confidence.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p class="small">Email: <a href="mailto:info@exploreease.example">info@exploreease.example</a></p>
+        <p class="small">Phone: +1 555 0100</p>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Send enquiry</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom"><p class="small">&copy; 2026 ExploreEase Travel. All rights reserved.</p></div>
+  </div>
+</footer>
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+  <img id="lightboxImg" src="" alt="">
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

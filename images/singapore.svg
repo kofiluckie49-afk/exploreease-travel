@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-label="Singapore skyline and garden supertrees">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1F3A"/><stop offset=".5" stop-color="#2f6f7a"/><stop offset=".82" stop-color="#e98f8a"/><stop offset="1" stop-color="#ffd9b0"/></linearGradient>
+<radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff3d6"/><stop offset="1" stop-color="#fff3d6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="820" fill="url(#sky)"/>
+<circle cx="1000" cy="300" r="230" fill="url(#sun)"/><circle cx="1000" cy="300" r="62" fill="#fff0cf"/>
+<g fill="#0B1F3A" opacity=".82">
+<rect x="80" y="360" width="80" height="360"/><rect x="180" y="300" width="70" height="420"/>
+<rect x="270" y="400" width="64" height="320"/><rect x="600" y="330" width="78" height="390"/>
+<rect x="690" y="380" width="60" height="340"/>
+<g><rect x="350" y="300" width="56" height="420"/><rect x="420" y="300" width="56" height="420"/><rect x="490" y="300" width="56" height="420"/><path d="M340 300 Q426 230 516 300Z" fill="#0B1F3A"/><ellipse cx="428" cy="280" rx="120" ry="34"/></g>
+</g>
+<g transform="translate(820 360)" stroke="#0E7C7B" stroke-width="10" fill="none">
+<path d="M40 360 L40 0"/><path d="M40 60 C-10 30 -40 60 -60 110"/><path d="M40 90 C90 60 130 90 150 140"/><path d="M40 150 C0 130 -30 160 -44 200"/><path d="M40 180 C80 160 120 190 134 230"/>
+<g stroke="none" fill="#1f9c8f" opacity=".9"><ellipse cx="40" cy="-6" rx="60" ry="26"/></g>
+</g>
+<g transform="translate(1000 360)" stroke="#0E7C7B" stroke-width="9" fill="none">
+<path d="M30 320 L30 20"/><path d="M30 70 C-6 44 -30 70 -44 112"/><path d="M30 110 C66 84 100 110 116 150"/><path d="M30 170 C0 150 -22 176 -34 210"/>
+<g stroke="none" fill="#1f9c8f" opacity=".9"><ellipse cx="30" cy="14" rx="48" ry="22"/></g>
+</g>
+<rect y="720" width="1200" height="100" fill="#0E7C7B"/>
+<g stroke="#fff" stroke-opacity=".22" stroke-width="3" fill="none"><path d="M120 762 q70 -12 140 0 t140 0"/><path d="M780 778 q70 -12 140 0 t140 0"/></g>
+</svg>

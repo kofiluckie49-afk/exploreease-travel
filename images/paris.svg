@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-label="Eiffel Tower at golden hour">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2f5a"/><stop offset=".45" stop-color="#9a6d8e"/><stop offset=".78" stop-color="#f2a96f"/><stop offset="1" stop-color="#ffe0ad"/></linearGradient>
+<radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff3d6"/><stop offset=".55" stop-color="#ffba73"/><stop offset="1" stop-color="#ffba73" stop-opacity="0"/></radialGradient>
+<linearGradient id="tower" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2233"/><stop offset="1" stop-color="#5a3a2e"/></linearGradient>
+</defs>
+<rect width="1200" height="820" fill="url(#sky)"/>
+<circle cx="600" cy="430" r="300" fill="url(#sun)"/>
+<g fill="#3a2f5a" opacity=".5"><rect x="0" y="640" width="1200" height="180"/></g>
+<g fill="#2a1c2e" opacity=".55"><rect x="80" y="560" width="120" height="100"/><rect x="240" y="590" width="90" height="70"/><rect x="900" y="580" width="110" height="80"/><rect x="1040" y="560" width="120" height="100"/></g>
+<g transform="translate(600 120)" fill="url(#tower)">
+<rect x="-6" y="0" width="12" height="70"/><rect x="-3" y="-30" width="6" height="30"/>
+<path d="M-26 70 L-58 300 L-90 470 L-150 620 L-110 620 L-66 470 L-30 300 L-10 70Z"/>
+<path d="M26 70 L58 300 L90 470 L150 620 L110 620 L66 470 L30 300 L10 70Z"/>
+<rect x="-66" y="300" width="132" height="16"/>
+<rect x="-96" y="468" width="192" height="20"/>
+<path d="M-150 620 L-150 690 L-120 690 L-92 540 L92 540 L120 690 L150 690 L150 620Z" opacity=".0"/>
+<rect x="-150" y="618" width="40" height="76"/><rect x="110" y="618" width="40" height="76"/>
+<path d="M-110 540 L-150 618 L150 618 L110 540Z"/>
+</g>
+<rect y="694" width="1200" height="126" fill="#241829"/>
+</svg>

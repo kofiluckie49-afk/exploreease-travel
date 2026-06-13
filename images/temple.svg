@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-label="Heritage temple silhouette at golden hour">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1d44"/><stop offset=".5" stop-color="#8a5b73"/><stop offset=".8" stop-color="#f0a05f"/><stop offset="1" stop-color="#ffe0a8"/></linearGradient>
+<radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff3d6"/><stop offset=".5" stop-color="#ffbe6e"/><stop offset="1" stop-color="#ffbe6e" stop-opacity="0"/></radialGradient>
+<linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2433"/><stop offset="1" stop-color="#5a3528"/></linearGradient>
+</defs>
+<rect width="1200" height="820" fill="url(#sky)"/>
+<circle cx="600" cy="380" r="300" fill="url(#sun)"/><circle cx="600" cy="390" r="86" fill="#fff0cf"/>
+<g fill="#2a1d44" opacity=".5"><path d="M0 600 q120 -40 240 0 t240 0 t240 0 t240 0 t240 0 V820 H0Z"/></g>
+<g transform="translate(600 200)" fill="url(#t)">
+<rect x="-10" y="-40" width="20" height="40"/><circle cx="0" cy="-50" r="12"/>
+<path d="M-120 0 L0 -10 L120 0 L70 24 L-70 24Z"/>
+<path d="M-150 40 L0 24 L150 40 L96 70 L-96 70Z"/>
+<rect x="-96" y="70" width="192" height="14"/>
+<path d="M-186 110 L0 84 L186 110 L120 150 L-120 150Z"/>
+<rect x="-120" y="150" width="240" height="16"/>
+<path d="M-220 200 L0 166 L220 200 L150 250 L-150 250Z"/>
+<rect x="-150" y="250" width="300" height="170"/>
+<rect x="-40" y="300" width="80" height="120" fill="#1c1320"/>
+<g fill="#2a1d28"><rect x="-130" y="290" width="50" height="130"/><rect x="80" y="290" width="50" height="130"/></g>
+</g>
+<rect y="600" width="1200" height="220" fill="#1c1430"/>
+<g stroke="#ffbe6e" stroke-opacity=".4" stroke-width="2" fill="none"><path d="M120 650 h960"/></g>
+</svg>

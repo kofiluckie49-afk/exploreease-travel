@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-label="Maldives overwater villas and turquoise lagoon">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e3a66"/><stop offset=".5" stop-color="#5bb6c9"/><stop offset="1" stop-color="#ffe7c2"/></linearGradient>
+<linearGradient id="lagoon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cdeee4"/><stop offset=".4" stop-color="#4fd0c2"/><stop offset="1" stop-color="#0fa7a0"/></linearGradient>
+<radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff7e0"/><stop offset="1" stop-color="#fff7e0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="820" fill="url(#sky)"/>
+<circle cx="940" cy="220" r="220" fill="url(#sun)"/><circle cx="940" cy="220" r="64" fill="#fff3d6"/>
+<g fill="#ffffff" opacity=".7"><ellipse cx="300" cy="180" rx="130" ry="30"/><ellipse cx="640" cy="140" rx="90" ry="22"/></g>
+<rect y="430" width="1200" height="390" fill="url(#lagoon)"/>
+<g opacity=".5" fill="#ffffff"><path d="M0 430 H1200 V450 H0Z"/></g>
+<g transform="translate(560 360)">
+<rect x="-180" y="68" width="520" height="14" fill="#7a5230"/>
+<g fill="#8a5a34"><rect x="-150" y="80" width="12" height="80"/><rect x="-40" y="80" width="12" height="80"/><rect x="120" y="80" width="12" height="80"/><rect x="290" y="80" width="12" height="80"/></g>
+<g><rect x="-160" y="18" width="120" height="56" rx="6" fill="#fbf6ec"/><polygon points="-160,18 -100,-22 -40,18" fill="#cf7b4a"/></g>
+<g><rect x="40" y="6" width="130" height="68" rx="6" fill="#fbf6ec"/><polygon points="40,6 105,-36 170,6" fill="#d98a55"/></g>
+<g><rect x="220" y="22" width="110" height="52" rx="6" fill="#fbf6ec"/><polygon points="220,22 275,-16 330,22" fill="#cf7b4a"/></g>
+</g>
+<g transform="translate(160 470)"><ellipse cx="40" cy="40" rx="150" ry="34" fill="#f4e3bf"/><g transform="translate(60 36)"><rect x="-6" y="-2" width="13" height="56" rx="5" fill="#6b3f1e"/><g fill="#1f7a5e"><path d="M2 -4 C-50 -22 -90 -10 -112 16 C-66 0 -28 4 4 22Z"/><path d="M4 -6 C50 -26 96 -18 120 10 C78 -2 36 2 6 20Z"/><path d="M0 -8 C-14 -60 6 -96 40 -110 C18 -68 12 -30 6 6Z"/></g></g></g>
+</svg>
